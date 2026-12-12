@@ -81,3 +81,15 @@ Critérios adicionais de aceite:
 - [ ] Links acadêmicos clicáveis no Streamlit e preservados no relatório baixável.
 - [ ] Links fixos renderizados sem chamadas extras de IA.
 - [ ] Diferenciar a classificação qualitativa do modelo dos valores de referência por peso e modo de preparo; informar que as tabelas são para consulta independente.
+
+## Aviso profissional obrigatório — última linha do relatório
+
+A análise do NutriCrewAI é uma orientação informativa gerada por IA a partir dos alimentos visíveis e dos objetivos/restrições informados. Não é diagnóstico, prescrição de dieta ou substituto da avaliação individual por profissional habilitado. O usuário deve avaliar criticamente as sugestões e buscar confirmação profissional, especialmente em caso de alergias, intolerâncias ou condições de saúde.
+
+Texto fixo obrigatório, após as referências nutricionais, como última linha de toda análise nutricional exibida no Streamlit e do relatório baixável:
+
+> Esta análise é informativa, foi gerada por inteligência artificial e não substitui a avaliação de um profissional de saúde. Confirme as orientações com um nutricionista e, em caso de dúvidas, consulte um profissional habilitado.
+
+O aviso será inserido deterministicamente pela aplicação, não dependerá do texto gerado pelo modelo e não consumirá tokens adicionais. Não substitui alertas específicos sobre riscos ou ingredientes incertos.
+
+- [ ] Testar que o aviso está presente na última linha da análise exibida e do relatório baixável, inclusive quando a resposta do modelo não o inclui.
