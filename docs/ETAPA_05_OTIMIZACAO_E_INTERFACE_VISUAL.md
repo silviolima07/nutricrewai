@@ -66,3 +66,18 @@ Exemplo qualitativo, não avaliação de uma fotografia real. Para intolerância
 - [ ] Atualizar README, instruções de configuração e testes; preservar funcionalidades existentes ou documentar migração.
 
 **Resultado esperado:** menos texto repetitivo, menor consumo de tokens quando possível e informação visual acionável, preservando segurança e clareza. A etapa só será considerada concluída após implementação e validação.
+
+## Complemento de escopo — Referências nutricionais verificáveis (12/12/2026)
+
+Incluir no rodapé da interface de resultados e no relatório baixável uma seção fixa e discreta **Consulte calorias e nutrientes dos alimentos**:
+
+- Referência principal: [TBCA — Tabela Brasileira de Composição de Alimentos (USP)](https://www.tbca.net.br/base-dados/composicao_alimentos.php), com busca pelo nome do alimento, preparo, composição por 100 g e medidas caseiras.
+- Referência complementar: [TACO — Tabela Brasileira de Composição de Alimentos (NEPA/UNICAMP)](https://nepa.unicamp.br/publicacoes/).
+
+Os links serão constantes da aplicação, não URLs geradas pelo LLM. Não requerem RAG, agente adicional, consulta automática ou tokens de IA. Nesta etapa, as tabelas são referências para consulta independente, não fontes automaticamente consultadas pelo agente; não alegar que uma recomendação específica foi verificada nelas quando não foi. Não copiar a base de dados ou comercializar seu conteúdo sem verificar as condições de uso. Não inferir calorias da porção fotografada sem peso e composição conhecidos.
+
+Critérios adicionais de aceite:
+
+- [ ] Links acadêmicos clicáveis no Streamlit e preservados no relatório baixável.
+- [ ] Links fixos renderizados sem chamadas extras de IA.
+- [ ] Diferenciar a classificação qualitativa do modelo dos valores de referência por peso e modo de preparo; informar que as tabelas são para consulta independente.
