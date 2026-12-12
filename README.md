@@ -34,3 +34,9 @@ A interface usa a API em `http://127.0.0.1:8000`. Para outro endereço,
 configure `NUTRICREW_API_URL` no `.env`. Na página **Carregar imagem**,
 selecione uma foto e as observações e clique em **Analisar refeição**.
 Quando houver relatório, o botão **Baixar análise** salva o texto em Markdown.
+
+## Próxima etapa — 05: otimização e interface visual
+
+**Status: planejada (12/12/2026).** A integração Streamlit/API está implementada; a próxima etapa prioriza a classificação qualitativa dos alimentos por impacto sobre os objetivos e restrições do usuário, com foto original, ranking visual, recomendações concisas e observabilidade do consumo de tokens.
+
+Sem segmentação da imagem ou chamadas adicionais de IA para a visualização. Consulte o [plano de implementação e critérios de aceite da etapa 05](docs/ETAPA_05_OTIMIZACAO_E_INTERFACE_VISUAL.md).
