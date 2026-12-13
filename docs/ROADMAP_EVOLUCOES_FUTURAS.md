@@ -17,7 +17,10 @@ Manter a proposta educativa, referências nutricionais verificáveis, indicaçã
 | V1.2 | Importação da ficha de treino fornecida pelo professor, por foto ou PDF, com confirmação e edição pelo usuário. |
 | V1.3 | Relacionar informações educativas da refeição ao objetivo e à rotina de treino. |
 | V1.4 | Histórico alimentar e de atividades, acompanhamento semanal e relatórios. |
+| V1.5 | Jornada individual, avatar, níveis e conquistas por hábitos (gamificação). |
+| V1.6 | Cartões de conquistas e compartilhamento social voluntário. |
 | V2.0 | Avaliar plataforma comercial centralizada, nome de produto Nutri Virtual e parceria com academias. |
+| V2.x ou posterior | Avaliar comunidade e desafios coletivos após validação individual. |
 
 A numeração é uma proposta de roadmap, não representa releases publicados nem compromissos de implementação.
 
@@ -70,3 +73,41 @@ Piloto sugerido após a versão atual concluída: uma academia em São José dos
 ## 8. Critério para retomar este roadmap
 
 Concluir a versão atual, validar seus testes e documentar pendências. Somente então revisar as prioridades futuras, começando por benchmarking e validação com usuários/profissionais antes de ampliar o escopo. Nenhuma funcionalidade futura foi implementada por este registro.
+
+## 9. Gamificação da jornada e compartilhamento social
+
+**Registro: 13/12/2026. Status: proposta futura, não implementada.** Preservar a prioridade da V1.0 e da etapa 05. A numeração abaixo é indicativa e deverá ser conciliada com as demais evoluções.
+
+### 9.1. Experiência centrada no usuário
+
+Pensar no Nutri Virtual como um sistema de acompanhamento contínuo, não apenas como uma ferramenta de análise de refeições. Adotar a perspectiva de quem usa o produto: por que retornar, o que gostaria de acompanhar e como perceber valor ao longo do tempo? Validar hipóteses com usuários, protótipos e testes de usabilidade antes de ampliar o escopo.
+
+### 9.2. Jornada individual e avatar
+
+- Permitir escolher objetivo pessoal, avatar e periodicidade de acompanhamento (por exemplo, semanal, quinzenal ou mensal), com possibilidade de alteração.
+- Registrar a evolução ao longo do tempo, incluindo peso apenas se a pessoa desejar, metas de hábitos e atividades adequadas ao seu contexto. Mostrar histórico e tendências com explicações sobre oscilações naturais.
+- Representar a jornada por degraus, níveis, medalhas, pontos de experiência e elementos visuais do avatar desbloqueáveis. Exemplos de níveis: Iniciante, Explorador, Determinado, Persistente e Conquistador.
+- Recompensar regularidade, aprendizado, reflexão, hábitos sustentáveis e retomada da rotina, nunca velocidade ou magnitude do emagrecimento, restrição calórica ou comparação corporal. A aparência física do avatar não deve se tornar mais ou menos valorizada conforme o peso.
+- Oferecer feedback acolhedor, sem punições, perda de conquistas ou mensagens culpabilizantes quando a pessoa não alcançar uma meta. Permitir pausas e desativação da gamificação e do acompanhamento de peso.
+- Exemplo: após quatro semanas de acompanhamento, liberar uma medalha de dedicação e um novo acessório do avatar, independentemente de oscilações no peso. Metas de saúde devem ser individualizadas e, quando necessário, acordadas com profissional habilitado.
+
+### 9.3. Conquistas compartilháveis
+
+- Ao desbloquear uma conquista, oferecer um cartão visual personalizado com avatar (opcional), título, mensagem positiva, marca Nutri Virtual e, quando disponível, link público do produto.
+- Permitir pré-visualização, edição e escolha do que compartilhar. Exemplo: “30 dias de dedicação — pequenas escolhas, grandes transformações”.
+- Facilitar compartilhamento voluntário em LinkedIn, Facebook, X/Twitter, WhatsApp e Instagram, por mecanismos compatíveis com cada plataforma (link, imagem exportável ou compartilhamento nativo quando disponível). Nunca publicar automaticamente.
+- Por padrão não incluir peso, medidas, diagnóstico, fotos de refeições ou outros dados pessoais de saúde. Não expor identificadores ou links que permitam acessar o histórico privado.
+- Hipótese comercial: a celebração das conquistas pode melhorar engajamento, retenção e aquisição orgânica por indicação (viral loop). Validar esse efeito; não presumir crescimento.
+
+### 9.4. Comunidade — hipótese posterior
+
+Começar pelo acompanhamento individual. Em uma fase posterior, avaliar relatos de usuários que autorizem expressamente o compartilhamento, desafios coletivos de hábitos e exemplos de persistência. Evitar rankings de emagrecimento, comparação de corpos e divulgação de dados sensíveis. Definir moderação, consentimento, possibilidade de retirada e proteção de dados antes de qualquer recurso comunitário.
+
+### 9.5. Implementação e avaliação
+
+- Reutilizar o histórico e o perfil previstos nas V1.1 e V1.4. Avaliar tabelas de jornada, check-ins, conquistas, eventos de desbloqueio e preferências de privacidade; regras determinísticas e idempotentes para pontuação e progressão.
+- Gerar cartões com Python/Pillow ou tecnologia equivalente, sem chamadas adicionais a LLM para medalhas, níveis ou renderização. Usar IA apenas quando houver benefício demonstrável, mantendo observabilidade de tokens.
+- Critérios iniciais de aceite: escolher avatar e frequência; registrar check-in opcional; desbloquear conquista por hábito; preservar conquistas após uma pausa; exportar cartão sem dados sensíveis por padrão; confirmar qualquer compartilhamento; desativar o recurso.
+- Avaliar retenção, frequência voluntária de retorno, satisfação, compartilhamentos opt-in, custo e possíveis efeitos adversos (pressão, culpa, comparação). Revisar com profissionais e usuários antes do lançamento.
+- Hipótese de sequência: V1.5 — jornada individual e gamificação; V1.6 — cartões e compartilhamento; V2.x ou posterior — comunidade, condicionada à validação da experiência individual. Manter a V2.0 comercial já proposta, sem compromisso com a numeração.
+
